@@ -18,6 +18,58 @@ int recMin(int arr[], int n) {
     return min(arr[0], recMin(arr + 1, n - 1)); // recursive case
 }
 
+/*
+n = 5
+arr[n] = {1, 2, 3, 4, 5}
+
+recMax(arr, n) -> we get 5 as a result
+    ^
+    |
+    5
+    |
+n = 5
+1 2 3 4 5
+^
+start
+return max(arr[0], max(arr + 1, n - 1)) -> return max(1, 5)
+    ^
+    |
+    5
+    |
+n = 4
+1 2 3 4 5
+  ^
+  start
+return max(arr[0], max(arr + 1, n - 1)) -> return max(2, 5)
+    ^
+    |
+    5
+    |
+n = 3
+1 2 3 4 5
+    ^
+    start
+return max(arr[0], max(arr + 1, n - 1)) -> return max(3, 5)
+    ^
+    |
+    5
+    |
+n = 2
+1 2 3 4 5
+      ^
+      start
+return max(arr[0], max(arr + 1, n - 1)) -> return max(4, 5)
+    ^
+    |
+    5
+    |
+n = 1
+1 2 3 4 5
+        ^
+        start
+return arr[0]
+*/
+
 int main() {
 
     int n;

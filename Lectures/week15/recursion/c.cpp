@@ -7,6 +7,7 @@ Fibonacci: recursive and iterative versions.
 
 using namespace std;
 
+// 0 1 1 2 3 5 8 13 21 34 etc ...
 long long fibonacci(int n) {
     if(n <= 1) return n;                        // base cases: 0, 1
     return fibonacci(n - 1) + fibonacci(n - 2); // recursive case
